@@ -25,10 +25,10 @@
 typedef enum { STATE_NORM, STATE_WARN, STATE_ALARM } State;
 typedef struct {
     char file[LEN];       
-    double q0;            
+    double q0;           
     double tol, alarm;    
-    int with_stats;      
-    int step;             
+    int with_stats;     
+    int step;       
 } Settings;
 int read_line(char *buf, int size);
 int parse_number(const char *s, double *value);
@@ -39,5 +39,4 @@ const char *state_name(State state);
 void stats(double s, double s2, int n, double *mean, double *sd);
 void process_stream(FILE *f, const Settings *set);
 void run(const Settings *set);
-
 #endif
