@@ -35,7 +35,6 @@ int main(int argc, char *argv[]) {
         printf("1 - запустить  2 - имя файла  3 - Q0 и пороги\n"
                "4 - режим  5 - пошагово вкл/выкл  0 - выход\n> ");
         if (!read_line(cmd, LEN) || strcmp(cmd, "0") == 0) break;
-
         if (strcmp(cmd, "1") == 0) run(&set);
         else if (strcmp(cmd, "2") == 0) {
             printf("Имя файла (пусто - клавиатура): ");
