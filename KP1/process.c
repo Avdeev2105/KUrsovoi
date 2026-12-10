@@ -23,7 +23,7 @@ int read_x(FILE *f, double *x, char *token) {
     if (fscanf(f, "%63s", token) != 1) return EOF;
     while ((c = getc(f)) != EOF && !isspace((unsigned char)c)) too_long = 1;
     if (c != EOF) ungetc(c, f);
-    if (strncmp(token, "\xEF\xBB\xBF", 3) == 0) 
+    if (strncmp(token, "\xEF\xBB\xBF", 3) == 0) /* метка UTF-8 */
         memmove(token, token + 3, strlen(token + 3) + 1);
     return !too_long && parse_number(token, x);
 }
@@ -94,7 +94,6 @@ void process_stream(FILE *f, const Settings *set) {
     else printf("Достигнут конец данных.\n");
     printf("Записей: %d, обработано: %d, ошибочных: %d\n",
            records, valid, records - valid);
-
     if (!stopped && records > 0 && valid != N)
         printf("Внимание: по варианту ожидается %d измерений.\n", N);
     if (!set->with_stats) return;
