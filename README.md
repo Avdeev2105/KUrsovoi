@@ -79,6 +79,11 @@ X = 60 (3-я ветвь): Q = 4·ln(60 − 43) + 60 = 4·ln 17 + 60 ≈ 4·2.833
 <img width="657" height="1502" alt="image" src="https://github.com/user-attachments/assets/866f74f2-3673-4f7c-a935-052a189338e1" />
 
 
+**Пример работы программы:**
+
+<img width="411" height="407" alt="image" src="https://github.com/user-attachments/assets/01b97da3-ab23-4124-aa10-af8f8a75f166" />
+
+
 **РАЗРАБОТЧИК** 
 Авдеев Арсений Андреевич 
 бИЦТ-262
