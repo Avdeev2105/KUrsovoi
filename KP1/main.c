@@ -1,5 +1,4 @@
 #define _CRT_SECURE_NO_WARNINGS
-#endif
 #include <locale.h>
 #include "process.h"
 
