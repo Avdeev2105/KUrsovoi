@@ -1,10 +1,6 @@
 #define _CRT_SECURE_NO_WARNINGS
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
 #include <math.h>
 #include "process.h"
-#endif
 /* Пропускает остаток строки во входном потоке stdin. */
 void clear_input(void) {
     int c;
